@@ -1,0 +1,15 @@
+date,category,description,amount,payment_method
+2026-01-02,Food,Groceries,1250.0,UPI
+2026-01-03,Transport,Metro card,300.0,Card
+2026-01-04,Utilities,Electricity bill,1850.0,UPI
+2026-01-05,Food,Lunch,220.0,Cash
+2026-01-06,Entertainment,Movie,450.0,Card
+2026-01-07,Shopping,Notebook,180.0,UPI
+2026-01-08,Food,Groceries,980.0,UPI
+2026-01-09,Transport,Cab ride,275.0,UPI
+2026-01-10,Utilities,Internet,450.0,UPI
+2026-01-11,Food,Dinner,560.0,Cash
+2026-01-12,Uncategorized,Pharmacy,340.0,Card
+2026-01-13,Shopping,Shoes,2100.0,Unknown
+2026-01-14,Entertainment,Streaming,499.0,Card
+2026-01-15,Food,Snacks,95.0,Cash
